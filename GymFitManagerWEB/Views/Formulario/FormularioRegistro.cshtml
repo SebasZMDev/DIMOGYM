@@ -1,0 +1,194 @@
+﻿@{
+    ViewData["Title"] = "Formulario Registro";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<!-- Contenido de la página -->
+<div class="registration-container">
+    <!-- Header -->
+    <div class="header-section">
+        <h2>Únete a DIMOGYM</h2>
+        <p>Completa tu registro en solo 2 pasos</p>
+    </div>
+
+    <!-- Stepper -->
+    <div class="stepper-container">
+        <div class="stepper">
+            <div class="stepper-item active" data-step="1">
+                <div class="stepper-circle">
+                    <i class="bi bi-person-fill"></i>
+                </div>
+                <span class="stepper-label">Datos Personales</span>
+            </div>
+            <div class="stepper-item" data-step="2">
+                <div class="stepper-circle">
+                    <i class="bi bi-credit-card"></i>
+                </div>
+                <span class="stepper-label">Pago</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Formulario -->
+    <div class="form-card">
+        <!-- Paso 1: Datos Personales -->
+        <div class="step-content active" id="step-1">
+            <h3 class="form-section-title">
+                <i class="bi bi-person-badge"></i>
+                Datos Personales
+            </h3>
+
+            <div class="info-alert">
+                <i class="bi bi-info-circle me-2"></i>
+                Por favor, ingrese su información personal básica. Todos los campos marcados con (*) son obligatorios.
+            </div>
+
+            <div class="row g-3">
+                <!-- Documento -->
+                <div class="col-md-6">
+                    <label class="form-label">Tipo de Documento <span class="text-danger">*</span></label>
+                    <select class="form-select" id="tipoDocumento" required>
+                        <option value="">-- Seleccionar --</option>
+                        <option value="DNI" selected>DNI</option>
+                        <option value="CE">Carné de Extranjería</option>
+                        <option value="Pasaporte">Pasaporte</option>
+                    </select>
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Número de Documento <span class="text-danger">*</span></label>
+                    <input type="text" class="form-control" id="numeroDocumento" placeholder="Ej: 12345678" required />
+                </div>
+
+                <!-- Apellidos y Nombres -->
+                <div class="col-md-6">
+                    <label class="form-label">Apellidos <span class="text-danger">*</span></label>
+                    <input type="text" id="apellidos" class="form-control" placeholder="Ingrese sus apellidos" maxlength="30" required />
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Nombres <span class="text-danger">*</span></label>
+                    <input type="text" id="nombres" class="form-control" placeholder="Ingrese sus nombres" max maxlength="30" required />
+                </div>
+
+                <!-- Celular y Teléfono -->
+                <div class="col-md-6">
+                    <label class="form-label">Celular <span class="text-danger">*</span></label>
+                    <input type="text" id="celular" class="form-control" placeholder="Ej: 987654321" required />
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Teléfono</label>
+                    <input type="text" id="telefono" class="form-control" placeholder="Opcional" />
+                </div>
+
+                <!-- Correo Electrónico -->
+                <div class="col-md-12">
+                    <label class="form-label">Correo Electrónico <span class="text-danger">*</span></label>
+                    <input type="email" id="correo" class="form-control" placeholder="ejemplo@correo.com" maxlength="30" required />
+                    <small class="text-muted">Este correo será tu usuario para ingresar al sistema</small>
+                </div>
+
+                <!-- Contraseñas -->
+                <div class="col-md-6">
+                    <label class="form-label">Contraseña <span class="text-danger">*</span></label>
+                    <div class="input-group">
+                        <input type="password" id="clave" class="form-control" placeholder="Mínimo 6 caracteres" maxlength="30" required />
+                        <button class="btn btn-outline-secondary" type="button" onclick="toggleVisibility('clave', this)">
+                            <i class="bi bi-eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label">Confirmar Contraseña <span class="text-danger">*</span></label>
+                    <div class="input-group">
+                        <input type="password" id="confirmarClave" class="form-control" placeholder="Repita la contraseña" maxlength="30" required />
+                        <button class="btn btn-outline-secondary" type="button" onclick="toggleVisibility('confirmarClave', this)">
+                            <i class="bi bi-eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Fecha de Nacimiento y Sexo -->
+                <div class="col-md-6">
+                    <label class="form-label">Fecha de Nacimiento <span class="text-danger">*</span></label>
+                    <input type="date" id="fechaNacimiento" class="form-control" required />
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Sexo <span class="text-danger">*</span></label>
+                    <select class="form-select" id="sexo" required>
+                        <option value="">-- Seleccionar --</option>
+                        <option value="1">Masculino</option>
+                        <option value="2">Femenino</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <!-- Paso 2: Membresía y Pago -->
+        <!-- Paso 2: Membresía y Pago -->
+        <div class="step-content" id="step-2">
+                <h3 class="form-section-title">
+                    <i class="bi bi-credit-card-fill"></i> Membresía y Pago
+                </h3>
+                <div class="info-alert">
+                    <i class="bi bi-shield-check me-2"></i> Selecciona tu plan de membresía y método de pago.
+                </div>
+
+                <div class="row g-3">
+                    <!-- Selección de Membresía -->
+                    <div class="col-md-8">
+                        <label class="form-label">Tipo de Membresía <span class="text-danger">*</span></label>
+                        <select class="form-select" id="membresia" required></select>
+                    </div>
+
+                    <!-- Monto (solo lectura) -->
+                    <div class="col-md-4">
+                        <label class="form-label">Monto a Pagar</label>
+                        <input type="text" id="monto" class="form-control" readonly placeholder="S/ 0.00" />
+                    </div>
+
+                    <!-- Método de Pago -->
+                    <div class="col-12">
+                        <label class="form-label">Método de Pago <span class="text-danger">*</span></label>
+                        <select class="form-select" id="metodoPago" required></select>
+                    </div>
+
+                    <!-- === CONTENIDO DINÁMICO SEGÚN MÉTODO DE PAGO === -->
+                    <div class="col-12 mt-4" id="contenido-metodo-pago">
+                        <!-- Se llenará dinámicamente con JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Botones de Navegación -->
+        <div class="navigation-buttons">
+            <button class="btn btn-prev btn-nav" id="btn-prev" disabled>
+                <i class="bi bi-arrow-left"></i>
+                Atrás
+            </button>
+            <button class="btn btn-next btn-nav" id="btn-next">
+                Siguiente
+                <i class="bi bi-arrow-right"></i>
+            </button>
+            <button class="btn btn-finish btn-nav" id="btn-finish" style="display: none;">
+                <i class="bi bi-check-circle"></i>
+                Finalizar Registro
+            </button>
+        </div>
+    </div>
+</div>
+
+@section HeadStyles {
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="~/css/formulario.css" asp-append-version="true" />
+}
+
+@section Scripts {
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- Scripts en orden de dependencia -->
+    <script src="~/js/Utils/alerts.js" asp-append-version="true"></script>
+    <script src="~/js/Utils/Auxiliares.js"></script>
+    <script src="~/js/formulario/FormularioRegistro.js" asp-append-version="true"></script>
+}

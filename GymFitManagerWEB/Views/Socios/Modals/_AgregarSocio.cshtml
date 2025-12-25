@@ -1,0 +1,139 @@
+﻿<div class="p-2">
+
+    <div class="stepper-container mb-4">
+        <div class="stepper">
+            <div class="stepper-item active" data-step="1">
+                <div class="stepper-circle bg-primary text-white">
+                    <i class="bi bi-person-fill"></i>
+                </div>
+                <span class="stepper-label fw-bold">Datos</span>
+            </div>
+            <div class="stepper-line flex-grow-1 bg-secondary mx-2" style="height: 2px;"></div>
+            <div class="stepper-item" data-step="2">
+                <div class="stepper-circle bg-secondary text-white">
+                    <i class="bi bi-credit-card"></i>
+                </div>
+                <span class="stepper-label text-muted">Pago</span>
+            </div>
+        </div>
+    </div>
+
+    <form id="formRegistroAdmin">
+        <div class="step-content active" id="step-1">
+            <div class="alert alert-light border shadow-sm mb-4">
+                <div class="d-flex">
+                    <div class="me-3 text-primary"><i class="bi bi-info-circle-fill fs-4"></i></div>
+                    <div>
+                        <h6 class="mb-1 fw-bold">Registro Administrativo</h6>
+                        <small class="text-muted">Estás registrando un socio de forma presencial. Asegúrate de verificar su DNI.</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <label class="form-label small fw-bold text-muted">TIPO DOCUMENTO <span class="text-danger">*</span></label>
+                    <select class="form-select form-select-sm" id="tipoDocumento" required>
+
+                    </select>
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label small fw-bold text-muted">NRO. DOCUMENTO <span class="text-danger">*</span></label>
+                    <input type="text" class="form-control form-control-sm" id="numeroDocumento" placeholder="12345678" maxlength="15" required />
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label small fw-bold text-muted">NOMBRES <span class="text-danger">*</span></label>
+                    <input type="text" id="nombres" class="form-control form-control-sm" placeholder="Nombres del socio" maxlength="50" required />
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label small fw-bold text-muted">APELLIDOS <span class="text-danger">*</span></label>
+                    <input type="text" id="apellidos" class="form-control form-control-sm" placeholder="Apellidos completos" maxlength="50" required />
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label small fw-bold text-muted">CELULAR <span class="text-danger">*</span></label>
+                    <input type="text" id="celular" class="form-control form-control-sm" placeholder="987654321" maxlength="15" required />
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label small fw-bold text-muted">CORREO <span class="text-danger">*</span></label>
+                    <input type="email" id="correo" class="form-control form-control-sm" placeholder="cliente@email.com" required />
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label small fw-bold text-muted">CONTRASEÑA TEMPORAL <span class="text-danger">*</span></label>
+                    <div class="input-group input-group-sm">
+                        <input type="password" id="clave" class="form-control" placeholder="Mínimo 6 caracteres" required />
+                        <button class="btn btn-outline-secondary" type="button" onclick="toggleVisibility('clave', this)">
+                            <i class="bi bi-eye"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label small fw-bold text-muted">CONFIRMAR CONTRASEÑA <span class="text-danger">*</span></label>
+                    <div class="input-group input-group-sm">
+                        <input type="password" id="confirmarClave" class="form-control" placeholder="Repetir contraseña" required />
+                        <button class="btn btn-outline-secondary" type="button" onclick="toggleVisibility('confirmarClave', this)">
+                            <i class="bi bi-eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label small fw-bold text-muted">FECHA NACIMIENTO <span class="text-danger">*</span></label>
+                    <input type="date" id="fechaNacimiento" class="form-control form-control-sm" required />
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label small fw-bold text-muted">SEXO <span class="text-danger">*</span></label>
+                    <select class="form-select form-select-sm" id="sexo" required>
+ 
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="step-content d-none" id="step-2">
+            <div class="bg-light p-3 rounded mb-3">
+                <h6 class="text-primary fw-bold mb-3"><i class="bi bi-cart-check-fill me-2"></i>Detalles de la Venta</h6>
+
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label class="form-label small fw-bold text-muted">PLAN DE MEMBRESÍA <span class="text-danger">*</span></label>
+                        <select class="form-select form-select-sm" id="membresia" required></select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label small fw-bold text-muted">MONTO A COBRAR</label>
+                        <div class="input-group input-group-sm">
+                            <span class="input-group-text bg-success text-white fw-bold">S/</span>
+                            <input type="text" id="monto" class="form-control fw-bold text-end" readonly value="0.00" />
+                        </div>
+                    </div>
+
+                    <div class="col-12">
+                        <label class="form-label small fw-bold text-muted">MÉTODO DE PAGO <span class="text-danger">*</span></label>
+                        <div class="d-flex gap-3 mt-1" id="contenedorMetodosPago">
+                            <select class="form-select form-select-sm" id="metodoPago" required></select>
+                        </div>
+                    </div>
+
+                    <div class="col-12 mt-3" id="contenido-metodo-pago"></div>
+                </div>
+            </div>
+        </div>
+    </form>
+
+    <div class="d-flex justify-content-between mt-4 pt-3 border-top">
+        <button type="button" class="btn btn-outline-secondary" id="btn-prev" disabled>
+            <i class="bi bi-arrow-left me-1"></i> Atrás
+        </button>
+        <div>
+            <button type="button" class="btn btn-primary px-4" id="btn-next">
+                Siguiente <i class="bi bi-arrow-right ms-1"></i>
+            </button>
+            <button type="button" class="btn btn-success px-4 d-none" id="btn-finish">
+                <i class="bi bi-check-circle-fill me-1"></i> Finalizar Registro
+            </button>
+        </div>
+    </div>
+</div>

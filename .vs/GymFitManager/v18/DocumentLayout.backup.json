@@ -1,0 +1,1001 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D162F9D8-5B8E-4993-B8FD-57479D1DA71E}|GymFitManager.BL.BE\\GymFitManager.BL.BE.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanager.bl.be\\metodopagobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D162F9D8-5B8E-4993-B8FD-57479D1DA71E}|GymFitManager.BL.BE\\GymFitManager.BL.BE.csproj|solutionrelative:gymfitmanager.bl.be\\metodopagobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D162F9D8-5B8E-4993-B8FD-57479D1DA71E}|GymFitManager.BL.BE\\GymFitManager.BL.BE.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanager.bl.be\\tipodocumentobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D162F9D8-5B8E-4993-B8FD-57479D1DA71E}|GymFitManager.BL.BE\\GymFitManager.BL.BE.csproj|solutionrelative:gymfitmanager.bl.be\\tipodocumentobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\gymfitmanager.pl.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\gymfitmanager.pl.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D162F9D8-5B8E-4993-B8FD-57479D1DA71E}|GymFitManager.BL.BE\\GymFitManager.BL.BE.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanager.bl.be\\clasegrupobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D162F9D8-5B8E-4993-B8FD-57479D1DA71E}|GymFitManager.BL.BE\\GymFitManager.BL.BE.csproj|solutionrelative:gymfitmanager.bl.be\\clasegrupobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D162F9D8-5B8E-4993-B8FD-57479D1DA71E}|GymFitManager.BL.BE\\GymFitManager.BL.BE.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanager.bl.be\\rutinabe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D162F9D8-5B8E-4993-B8FD-57479D1DA71E}|GymFitManager.BL.BE\\GymFitManager.BL.BE.csproj|solutionrelative:gymfitmanager.bl.be\\rutinabe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D162F9D8-5B8E-4993-B8FD-57479D1DA71E}|GymFitManager.BL.BE\\GymFitManager.BL.BE.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanager.bl.be\\pagobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D162F9D8-5B8E-4993-B8FD-57479D1DA71E}|GymFitManager.BL.BE\\GymFitManager.BL.BE.csproj|solutionrelative:gymfitmanager.bl.be\\pagobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D162F9D8-5B8E-4993-B8FD-57479D1DA71E}|GymFitManager.BL.BE\\GymFitManager.BL.BE.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanager.bl.be\\sexobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D162F9D8-5B8E-4993-B8FD-57479D1DA71E}|GymFitManager.BL.BE\\GymFitManager.BL.BE.csproj|solutionrelative:gymfitmanager.bl.be\\sexobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D162F9D8-5B8E-4993-B8FD-57479D1DA71E}|GymFitManager.BL.BE\\GymFitManager.BL.BE.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanager.bl.be\\entrenadorbe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D162F9D8-5B8E-4993-B8FD-57479D1DA71E}|GymFitManager.BL.BE\\GymFitManager.BL.BE.csproj|solutionrelative:gymfitmanager.bl.be\\entrenadorbe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D162F9D8-5B8E-4993-B8FD-57479D1DA71E}|GymFitManager.BL.BE\\GymFitManager.BL.BE.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanager.bl.be\\membresiabe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D162F9D8-5B8E-4993-B8FD-57479D1DA71E}|GymFitManager.BL.BE\\GymFitManager.BL.BE.csproj|solutionrelative:gymfitmanager.bl.be\\membresiabe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D162F9D8-5B8E-4993-B8FD-57479D1DA71E}|GymFitManager.BL.BE\\GymFitManager.BL.BE.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanager.bl.be\\asistenciabe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D162F9D8-5B8E-4993-B8FD-57479D1DA71E}|GymFitManager.BL.BE\\GymFitManager.BL.BE.csproj|solutionrelative:gymfitmanager.bl.be\\asistenciabe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\controllers\\usuarios\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\controllers\\usuarios\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\controllers\\utils\\utilidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\controllers\\utils\\utilidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF627664-91F2-43B2-8618-20EA051BA87A}|GymFitManager.BL.BC\\GymFitManager.BL.BC.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanager.bl.bc\\clasebc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF627664-91F2-43B2-8618-20EA051BA87A}|GymFitManager.BL.BC\\GymFitManager.BL.BC.csproj|solutionrelative:gymfitmanager.bl.bc\\clasebc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF627664-91F2-43B2-8618-20EA051BA87A}|GymFitManager.BL.BC\\GymFitManager.BL.BC.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanager.bl.bc\\entrenadorbc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF627664-91F2-43B2-8618-20EA051BA87A}|GymFitManager.BL.BC\\GymFitManager.BL.BC.csproj|solutionrelative:gymfitmanager.bl.bc\\entrenadorbc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\views\\socios\\socios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\views\\socios\\socios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\views\\entrenador\\entrenadores.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\views\\entrenador\\entrenadores.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B01CF17-7E79-4678-BE36-4893DECB50D9}|GymFitManager.DL.DALC\\GymFitManager.DL.DALC.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanager.dl.dalc\\datadalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B01CF17-7E79-4678-BE36-4893DECB50D9}|GymFitManager.DL.DALC\\GymFitManager.DL.DALC.csproj|solutionrelative:gymfitmanager.dl.dalc\\datadalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\views\\shared\\components\\_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\views\\shared\\components\\_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\views\\shared\\components\\_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\views\\shared\\components\\_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\views\\inicio\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\views\\inicio\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\wwwroot\\js\\inactividad.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\wwwroot\\js\\inactividad.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\views\\shared\\_layout_inicio.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\views\\shared\\_layout_inicio.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\wwwroot\\js\\utils\\alerts.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\wwwroot\\js\\utils\\alerts.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\wwwroot\\js\\usuarios\\perfil.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\wwwroot\\js\\usuarios\\perfil.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\wwwroot\\js\\socios\\socios.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\wwwroot\\js\\socios\\socios.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\wwwroot\\js\\sidebar\\sidebar.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\wwwroot\\js\\sidebar\\sidebar.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\wwwroot\\js\\rutinas\\rutinas.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\wwwroot\\js\\rutinas\\rutinas.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\wwwroot\\js\\formulario\\formularioregistrointerno.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\wwwroot\\js\\formulario\\formularioregistrointerno.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\wwwroot\\js\\formulario\\formularioregistro.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\wwwroot\\js\\formulario\\formularioregistro.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\wwwroot\\js\\clases\\entrenadorclases.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\wwwroot\\js\\clases\\entrenadorclases.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\wwwroot\\js\\clases\\gestionclases.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\wwwroot\\js\\clases\\gestionclases.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\wwwroot\\js\\entrenadores\\entrenadores.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\wwwroot\\js\\entrenadores\\entrenadores.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\wwwroot\\js\\clases\\calendario.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\wwwroot\\js\\clases\\calendario.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\views\\rutinas\\misrutinas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\views\\rutinas\\misrutinas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\views\\landing\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\views\\landing\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\views\\formulario\\mensajeexito.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\views\\formulario\\mensajeexito.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\views\\formulario\\formularioregistro.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\views\\formulario\\formularioregistro.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\views\\entrenador\\modals\\_verentrenador.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\views\\entrenador\\modals\\_verentrenador.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\views\\entrenador\\modals\\_editarentrenador.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\views\\entrenador\\modals\\_editarentrenador.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\views\\entrenador\\modals\\_agregarentrenador.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\views\\entrenador\\modals\\_agregarentrenador.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\views\\clases\\calendario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\views\\clases\\calendario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\views\\clases\\entrenadorclases.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\views\\clases\\entrenadorclases.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\views\\clases\\gestion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\views\\clases\\gestion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\controllers\\rutinas\\rutinascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\controllers\\rutinas\\rutinascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\controllers\\landingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\controllers\\landingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\models\\rutinamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\models\\rutinamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\controllers\\clase\\clasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\controllers\\clase\\clasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B01CF17-7E79-4678-BE36-4893DECB50D9}|GymFitManager.DL.DALC\\GymFitManager.DL.DALC.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanager.dl.dalc\\clasedalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B01CF17-7E79-4678-BE36-4893DECB50D9}|GymFitManager.DL.DALC\\GymFitManager.DL.DALC.csproj|solutionrelative:gymfitmanager.dl.dalc\\clasedalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\models\\clasemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\models\\clasemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\controllers\\accesocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\controllers\\accesocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\controllers\\entrenadores\\entrenadorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\controllers\\entrenadores\\entrenadorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\controllers\\socios\\socioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\controllers\\socios\\socioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF627664-91F2-43B2-8618-20EA051BA87A}|GymFitManager.BL.BC\\GymFitManager.BL.BC.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanager.bl.bc\\rutinabc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF627664-91F2-43B2-8618-20EA051BA87A}|GymFitManager.BL.BC\\GymFitManager.BL.BC.csproj|solutionrelative:gymfitmanager.bl.bc\\rutinabc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B01CF17-7E79-4678-BE36-4893DECB50D9}|GymFitManager.DL.DALC\\GymFitManager.DL.DALC.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanager.dl.dalc\\rutinadalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B01CF17-7E79-4678-BE36-4893DECB50D9}|GymFitManager.DL.DALC\\GymFitManager.DL.DALC.csproj|solutionrelative:gymfitmanager.dl.dalc\\rutinadalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\views\\usuarios\\usuario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\views\\usuarios\\usuario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B01CF17-7E79-4678-BE36-4893DECB50D9}|GymFitManager.DL.DALC\\GymFitManager.DL.DALC.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanager.dl.dalc\\usuariodalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B01CF17-7E79-4678-BE36-4893DECB50D9}|GymFitManager.DL.DALC\\GymFitManager.DL.DALC.csproj|solutionrelative:gymfitmanager.dl.dalc\\usuariodalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanagerweb\\models\\usuariomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55E29F3A-D6C7-4E33-AF53-69DF7B257EC6}|GymFitManagerWEB\\GymFitManager.PL.WEB.csproj|solutionrelative:gymfitmanagerweb\\models\\usuariomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF627664-91F2-43B2-8618-20EA051BA87A}|GymFitManager.BL.BC\\GymFitManager.BL.BC.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanager.bl.bc\\usuariobc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF627664-91F2-43B2-8618-20EA051BA87A}|GymFitManager.BL.BC\\GymFitManager.BL.BC.csproj|solutionrelative:gymfitmanager.bl.bc\\usuariobc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D162F9D8-5B8E-4993-B8FD-57479D1DA71E}|GymFitManager.BL.BE\\GymFitManager.BL.BE.csproj|c:\\users\\sebaszm\\downloads\\gymfitmanager\\gymfitmanager\\gymfitmanager\\gymfitmanager.bl.be\\usuariobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D162F9D8-5B8E-4993-B8FD-57479D1DA71E}|GymFitManager.BL.BE\\GymFitManager.BL.BE.csproj|solutionrelative:gymfitmanager.bl.be\\usuariobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GymFitManager.PL.WEB.csproj",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\GymFitManager.PL.WEB.csproj",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\GymFitManager.PL.WEB.csproj",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\GymFitManager.PL.WEB.csproj",
+              "RelativeToolTip": "GymFitManagerWEB\\GymFitManager.PL.WEB.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-23T00:34:22.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TipoDocumentoBE.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BE\\TipoDocumentoBE.cs",
+              "RelativeDocumentMoniker": "GymFitManager.BL.BE\\TipoDocumentoBE.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BE\\TipoDocumentoBE.cs",
+              "RelativeToolTip": "GymFitManager.BL.BE\\TipoDocumentoBE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T15:06:12.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SexoBE.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BE\\SexoBE.cs",
+              "RelativeDocumentMoniker": "GymFitManager.BL.BE\\SexoBE.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BE\\SexoBE.cs",
+              "RelativeToolTip": "GymFitManager.BL.BE\\SexoBE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T15:06:05.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MetodoPagoBE.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BE\\MetodoPagoBE.cs",
+              "RelativeDocumentMoniker": "GymFitManager.BL.BE\\MetodoPagoBE.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BE\\MetodoPagoBE.cs",
+              "RelativeToolTip": "GymFitManager.BL.BE\\MetodoPagoBE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T15:05:55.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MembresiaBE.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BE\\MembresiaBE.cs",
+              "RelativeDocumentMoniker": "GymFitManager.BL.BE\\MembresiaBE.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BE\\MembresiaBE.cs",
+              "RelativeToolTip": "GymFitManager.BL.BE\\MembresiaBE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T15:05:55.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PagoBE.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BE\\PagoBE.cs",
+              "RelativeDocumentMoniker": "GymFitManager.BL.BE\\PagoBE.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BE\\PagoBE.cs",
+              "RelativeToolTip": "GymFitManager.BL.BE\\PagoBE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T15:05:53.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EntrenadorBE.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BE\\EntrenadorBE.cs",
+              "RelativeDocumentMoniker": "GymFitManager.BL.BE\\EntrenadorBE.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BE\\EntrenadorBE.cs",
+              "RelativeToolTip": "GymFitManager.BL.BE\\EntrenadorBE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T15:05:53.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Program.cs",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Program.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Program.cs",
+              "RelativeToolTip": "GymFitManagerWEB\\Program.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAAEMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:47:01.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClaseGrupoBE.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BE\\ClaseGrupoBE.cs",
+              "RelativeDocumentMoniker": "GymFitManager.BL.BE\\ClaseGrupoBE.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BE\\ClaseGrupoBE.cs",
+              "RelativeToolTip": "GymFitManager.BL.BE\\ClaseGrupoBE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:47:01.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AsistenciaBE.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BE\\AsistenciaBE.cs",
+              "RelativeDocumentMoniker": "GymFitManager.BL.BE\\AsistenciaBE.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BE\\AsistenciaBE.cs",
+              "RelativeToolTip": "GymFitManager.BL.BE\\AsistenciaBE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T15:05:51.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RutinaBE.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BE\\RutinaBE.cs",
+              "RelativeDocumentMoniker": "GymFitManager.BL.BE\\RutinaBE.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BE\\RutinaBE.cs",
+              "RelativeToolTip": "GymFitManager.BL.BE\\RutinaBE.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAIwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:47:01.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Utilidad.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Controllers\\Utils\\Utilidad.cs",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Controllers\\Utils\\Utilidad.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Controllers\\Utils\\Utilidad.cs",
+              "RelativeToolTip": "GymFitManagerWEB\\Controllers\\Utils\\Utilidad.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T15:00:43.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EntrenadorBC.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BC\\EntrenadorBC.cs",
+              "RelativeDocumentMoniker": "GymFitManager.BL.BC\\EntrenadorBC.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BC\\EntrenadorBC.cs",
+              "RelativeToolTip": "GymFitManager.BL.BC\\EntrenadorBC.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T15:00:15.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ClaseController.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Controllers\\Clase\\ClaseController.cs",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Controllers\\Clase\\ClaseController.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Controllers\\Clase\\ClaseController.cs",
+              "RelativeToolTip": "GymFitManagerWEB\\Controllers\\Clase\\ClaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:47:01.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ClaseDALC.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.DL.DALC\\ClaseDALC.cs",
+              "RelativeDocumentMoniker": "GymFitManager.DL.DALC\\ClaseDALC.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.DL.DALC\\ClaseDALC.cs",
+              "RelativeToolTip": "GymFitManager.DL.DALC\\ClaseDALC.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAIwJsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:47:01.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ClaseBC.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BC\\ClaseBC.cs",
+              "RelativeDocumentMoniker": "GymFitManager.BL.BC\\ClaseBC.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BC\\ClaseBC.cs",
+              "RelativeToolTip": "GymFitManager.BL.BC\\ClaseBC.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:47:01.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ClaseModel.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Models\\ClaseModel.cs",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Models\\ClaseModel.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Models\\ClaseModel.cs",
+              "RelativeToolTip": "GymFitManagerWEB\\Models\\ClaseModel.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwCUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:47:01.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Controllers\\Usuarios\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Controllers\\Usuarios\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Controllers\\Usuarios\\UsuariosController.cs",
+              "RelativeToolTip": "GymFitManagerWEB\\Controllers\\Usuarios\\UsuariosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:47:01.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "sidebar.js",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\wwwroot\\js\\sidebar\\sidebar.js",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\wwwroot\\js\\sidebar\\sidebar.js",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\wwwroot\\js\\sidebar\\sidebar.js",
+              "RelativeToolTip": "GymFitManagerWEB\\wwwroot\\js\\sidebar\\sidebar.js",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAYwFAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-22T14:47:01.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "AccesoController.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Controllers\\AccesoController.cs",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Controllers\\AccesoController.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Controllers\\AccesoController.cs",
+              "RelativeToolTip": "GymFitManagerWEB\\Controllers\\AccesoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:47:01.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Socios.cshtml",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Socios\\Socios.cshtml",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Views\\Socios\\Socios.cshtml",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Socios\\Socios.cshtml",
+              "RelativeToolTip": "GymFitManagerWEB\\Views\\Socios\\Socios.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T14:47:01.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "RutinaModel.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Models\\RutinaModel.cs",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Models\\RutinaModel.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Models\\RutinaModel.cs",
+              "RelativeToolTip": "GymFitManagerWEB\\Models\\RutinaModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:47:01.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_Footer.cshtml",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Shared\\Components\\_Footer.cshtml",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Views\\Shared\\Components\\_Footer.cshtml",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Shared\\Components\\_Footer.cshtml",
+              "RelativeToolTip": "GymFitManagerWEB\\Views\\Shared\\Components\\_Footer.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAABgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T14:47:01.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Entrenadores.cshtml",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Entrenador\\Entrenadores.cshtml",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Views\\Entrenador\\Entrenadores.cshtml",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Entrenador\\Entrenadores.cshtml",
+              "RelativeToolTip": "GymFitManagerWEB\\Views\\Entrenador\\Entrenadores.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T14:47:01.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DataDALC.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.DL.DALC\\DataDALC.cs",
+              "RelativeDocumentMoniker": "GymFitManager.DL.DALC\\DataDALC.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.DL.DALC\\DataDALC.cs",
+              "RelativeToolTip": "GymFitManager.DL.DALC\\DataDALC.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:47:01.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_Header.cshtml",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Shared\\Components\\_Header.cshtml",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Views\\Shared\\Components\\_Header.cshtml",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Shared\\Components\\_Header.cshtml",
+              "RelativeToolTip": "GymFitManagerWEB\\Views\\Shared\\Components\\_Header.cshtml",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAAAJYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T14:47:01.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "inactividad.js",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\wwwroot\\js\\inactividad.js",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\wwwroot\\js\\inactividad.js",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\wwwroot\\js\\inactividad.js",
+              "RelativeToolTip": "GymFitManagerWEB\\wwwroot\\js\\inactividad.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-22T14:47:01.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_Layout_Inicio.cshtml",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Shared\\_Layout_Inicio.cshtml",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Views\\Shared\\_Layout_Inicio.cshtml",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Shared\\_Layout_Inicio.cshtml",
+              "RelativeToolTip": "GymFitManagerWEB\\Views\\Shared\\_Layout_Inicio.cshtml",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAwH0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T14:47:01.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Inicio\\Index.cshtml",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Views\\Inicio\\Index.cshtml",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Inicio\\Index.cshtml",
+              "RelativeToolTip": "GymFitManagerWEB\\Views\\Inicio\\Index.cshtml",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAAADgAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T14:47:01.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "alerts.js",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\wwwroot\\js\\Utils\\alerts.js",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\wwwroot\\js\\Utils\\alerts.js",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\wwwroot\\js\\Utils\\alerts.js",
+              "RelativeToolTip": "GymFitManagerWEB\\wwwroot\\js\\Utils\\alerts.js",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAAFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-22T14:47:01.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "socios.js",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\wwwroot\\js\\Socios\\socios.js",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\wwwroot\\js\\Socios\\socios.js",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\wwwroot\\js\\Socios\\socios.js",
+              "RelativeToolTip": "GymFitManagerWEB\\wwwroot\\js\\Socios\\socios.js",
+              "ViewState": "AgIAAGgBAAAAAAAAAAAQwEkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-22T14:47:01.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "rutinas.js",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\wwwroot\\js\\Rutinas\\rutinas.js",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\wwwroot\\js\\Rutinas\\rutinas.js",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\wwwroot\\js\\Rutinas\\rutinas.js",
+              "RelativeToolTip": "GymFitManagerWEB\\wwwroot\\js\\Rutinas\\rutinas.js",
+              "ViewState": "AgIAALwAAAAAAAAAAADwv6oAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-22T14:47:01.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "perfil.js",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\wwwroot\\js\\Usuarios\\perfil.js",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\wwwroot\\js\\Usuarios\\perfil.js",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\wwwroot\\js\\Usuarios\\perfil.js",
+              "RelativeToolTip": "GymFitManagerWEB\\wwwroot\\js\\Usuarios\\perfil.js",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAHIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-22T14:47:01.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "FormularioRegistroInterno.js",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\wwwroot\\js\\formulario\\FormularioRegistroInterno.js",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\wwwroot\\js\\formulario\\FormularioRegistroInterno.js",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\wwwroot\\js\\formulario\\FormularioRegistroInterno.js",
+              "RelativeToolTip": "GymFitManagerWEB\\wwwroot\\js\\formulario\\FormularioRegistroInterno.js",
+              "ViewState": "AgIAAPgAAAAAAAAAAAAAwOcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-22T14:47:01.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "FormularioRegistro.js",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\wwwroot\\js\\formulario\\FormularioRegistro.js",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\wwwroot\\js\\formulario\\FormularioRegistro.js",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\wwwroot\\js\\formulario\\FormularioRegistro.js",
+              "RelativeToolTip": "GymFitManagerWEB\\wwwroot\\js\\formulario\\FormularioRegistro.js",
+              "ViewState": "AgIAAN0AAAAAAAAAAAAAwD4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-22T14:47:01.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "entrenadores.js",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\wwwroot\\js\\Entrenadores\\entrenadores.js",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\wwwroot\\js\\Entrenadores\\entrenadores.js",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\wwwroot\\js\\Entrenadores\\entrenadores.js",
+              "RelativeToolTip": "GymFitManagerWEB\\wwwroot\\js\\Entrenadores\\entrenadores.js",
+              "ViewState": "AgIAAMMBAAAAAAAAAAAqwNIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-22T14:47:01.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "entrenadorClases.js",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\wwwroot\\js\\Clases\\entrenadorClases.js",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\wwwroot\\js\\Clases\\entrenadorClases.js",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\wwwroot\\js\\Clases\\entrenadorClases.js",
+              "RelativeToolTip": "GymFitManagerWEB\\wwwroot\\js\\Clases\\entrenadorClases.js",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-22T14:47:01.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "gestionClases.js",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\wwwroot\\js\\Clases\\gestionClases.js",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\wwwroot\\js\\Clases\\gestionClases.js",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\wwwroot\\js\\Clases\\gestionClases.js",
+              "RelativeToolTip": "GymFitManagerWEB\\wwwroot\\js\\Clases\\gestionClases.js",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAAwGgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-22T14:47:01.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "calendario.js",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\wwwroot\\js\\Clases\\calendario.js",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\wwwroot\\js\\Clases\\calendario.js",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\wwwroot\\js\\Clases\\calendario.js",
+              "RelativeToolTip": "GymFitManagerWEB\\wwwroot\\js\\Clases\\calendario.js",
+              "ViewState": "AgIAAGAAAAAAAAAAAAA4wB4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-22T14:47:01.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "MisRutinas.cshtml",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Rutinas\\MisRutinas.cshtml",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Views\\Rutinas\\MisRutinas.cshtml",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Rutinas\\MisRutinas.cshtml",
+              "RelativeToolTip": "GymFitManagerWEB\\Views\\Rutinas\\MisRutinas.cshtml",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAUwIgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T14:47:01.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Landing\\Index.cshtml",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Views\\Landing\\Index.cshtml",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Landing\\Index.cshtml",
+              "RelativeToolTip": "GymFitManagerWEB\\Views\\Landing\\Index.cshtml",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAAE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T14:47:01.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "MensajeExito.cshtml",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Formulario\\MensajeExito.cshtml",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Views\\Formulario\\MensajeExito.cshtml",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Formulario\\MensajeExito.cshtml",
+              "RelativeToolTip": "GymFitManagerWEB\\Views\\Formulario\\MensajeExito.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T14:47:01.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "FormularioRegistro.cshtml",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Formulario\\FormularioRegistro.cshtml",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Views\\Formulario\\FormularioRegistro.cshtml",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Formulario\\FormularioRegistro.cshtml",
+              "RelativeToolTip": "GymFitManagerWEB\\Views\\Formulario\\FormularioRegistro.cshtml",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAAAK4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T14:47:01.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "_VerEntrenador.cshtml",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Entrenador\\Modals\\_VerEntrenador.cshtml",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Views\\Entrenador\\Modals\\_VerEntrenador.cshtml",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Entrenador\\Modals\\_VerEntrenador.cshtml",
+              "RelativeToolTip": "GymFitManagerWEB\\Views\\Entrenador\\Modals\\_VerEntrenador.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T14:47:01.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "_EditarEntrenador.cshtml",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Entrenador\\Modals\\_EditarEntrenador.cshtml",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Views\\Entrenador\\Modals\\_EditarEntrenador.cshtml",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Entrenador\\Modals\\_EditarEntrenador.cshtml",
+              "RelativeToolTip": "GymFitManagerWEB\\Views\\Entrenador\\Modals\\_EditarEntrenador.cshtml",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAAE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T14:47:01.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "_AgregarEntrenador.cshtml",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Entrenador\\Modals\\_AgregarEntrenador.cshtml",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Views\\Entrenador\\Modals\\_AgregarEntrenador.cshtml",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Entrenador\\Modals\\_AgregarEntrenador.cshtml",
+              "RelativeToolTip": "GymFitManagerWEB\\Views\\Entrenador\\Modals\\_AgregarEntrenador.cshtml",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAAANkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T14:47:01.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Gestion.cshtml",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Clases\\Gestion.cshtml",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Views\\Clases\\Gestion.cshtml",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Clases\\Gestion.cshtml",
+              "RelativeToolTip": "GymFitManagerWEB\\Views\\Clases\\Gestion.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T14:47:01.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "EntrenadorClases.cshtml",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Clases\\EntrenadorClases.cshtml",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Views\\Clases\\EntrenadorClases.cshtml",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Clases\\EntrenadorClases.cshtml",
+              "RelativeToolTip": "GymFitManagerWEB\\Views\\Clases\\EntrenadorClases.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAUwBwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T14:47:01.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Calendario.cshtml",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Clases\\Calendario.cshtml",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Views\\Clases\\Calendario.cshtml",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Clases\\Calendario.cshtml",
+              "RelativeToolTip": "GymFitManagerWEB\\Views\\Clases\\Calendario.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T14:47:01.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "RutinasController.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Controllers\\Rutinas\\RutinasController.cs",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Controllers\\Rutinas\\RutinasController.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Controllers\\Rutinas\\RutinasController.cs",
+              "RelativeToolTip": "GymFitManagerWEB\\Controllers\\Rutinas\\RutinasController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:47:01.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "LandingController.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Controllers\\LandingController.cs",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Controllers\\LandingController.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Controllers\\LandingController.cs",
+              "RelativeToolTip": "GymFitManagerWEB\\Controllers\\LandingController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:47:01.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "EntrenadorController.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Controllers\\Entrenadores\\EntrenadorController.cs",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Controllers\\Entrenadores\\EntrenadorController.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Controllers\\Entrenadores\\EntrenadorController.cs",
+              "RelativeToolTip": "GymFitManagerWEB\\Controllers\\Entrenadores\\EntrenadorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:47:01.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "SociosController.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Controllers\\Socios\\SociosController.cs",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Controllers\\Socios\\SociosController.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Controllers\\Socios\\SociosController.cs",
+              "RelativeToolTip": "GymFitManagerWEB\\Controllers\\Socios\\SociosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:47:01.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "RutinaBC.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BC\\RutinaBC.cs",
+              "RelativeDocumentMoniker": "GymFitManager.BL.BC\\RutinaBC.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BC\\RutinaBC.cs",
+              "RelativeToolTip": "GymFitManager.BL.BC\\RutinaBC.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:47:01.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "RutinaDALC.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.DL.DALC\\RutinaDALC.cs",
+              "RelativeDocumentMoniker": "GymFitManager.DL.DALC\\RutinaDALC.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.DL.DALC\\RutinaDALC.cs",
+              "RelativeToolTip": "GymFitManager.DL.DALC\\RutinaDALC.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:47:01.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "UsuarioModel.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Models\\UsuarioModel.cs",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Models\\UsuarioModel.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Models\\UsuarioModel.cs",
+              "RelativeToolTip": "GymFitManagerWEB\\Models\\UsuarioModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:47:01.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Usuario.cshtml",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Usuarios\\Usuario.cshtml",
+              "RelativeDocumentMoniker": "GymFitManagerWEB\\Views\\Usuarios\\Usuario.cshtml",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManagerWEB\\Views\\Usuarios\\Usuario.cshtml",
+              "RelativeToolTip": "GymFitManagerWEB\\Views\\Usuarios\\Usuario.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T14:47:01.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "UsuarioBC.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BC\\UsuarioBC.cs",
+              "RelativeDocumentMoniker": "GymFitManager.BL.BC\\UsuarioBC.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BC\\UsuarioBC.cs",
+              "RelativeToolTip": "GymFitManager.BL.BC\\UsuarioBC.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:47:01.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "UsuarioBE.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BE\\UsuarioBE.cs",
+              "RelativeDocumentMoniker": "GymFitManager.BL.BE\\UsuarioBE.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.BL.BE\\UsuarioBE.cs",
+              "RelativeToolTip": "GymFitManager.BL.BE\\UsuarioBE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:47:01.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "UsuarioDALC.cs",
+              "DocumentMoniker": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.DL.DALC\\UsuarioDALC.cs",
+              "RelativeDocumentMoniker": "GymFitManager.DL.DALC\\UsuarioDALC.cs",
+              "ToolTip": "C:\\Users\\SebasZM\\Downloads\\GymFitManager\\GymFitManager\\GymFitManager\\GymFitManager.DL.DALC\\UsuarioDALC.cs",
+              "RelativeToolTip": "GymFitManager.DL.DALC\\UsuarioDALC.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:47:01.791Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

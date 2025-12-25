@@ -1,0 +1,143 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bienvenido - DIMOGYM</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link href="~/css/dimogym-colors.css" rel="stylesheet" />
+    <link href="~/css/landing.css" rel="stylesheet" />
+</head>
+<body class="landing-page">
+    <!--NAV-->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-landing fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-white fs-3" href="#">
+                <img src="~/images/logo_dimo_gym.png" alt="" style="height:40px;" class="me-2" />
+                DIMOGYM
+            </a>
+
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#planes">Planes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+
+                    <li class="nav-item ms-lg-3">
+                        <a href="/Acceso/Index" class="btn btn-outline-light rounded-pill px-4">
+                            <i class="bi bi-person-circle me-2"></i> Ingresar
+                        </a>
+                    </li>
+
+                    <li class="nav-item ms-lg-2">
+                        <a href="/FormularioRegistro/Index" class="btn btn-primary rounded-pill px-4 fw-bold">
+                            ¡Matricularse Ya!
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!--CARRUSEL DE IMGS -->
+    <div id="heroCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active" style="background-image: url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1470&auto=format&fit=crop');">
+                <div class="carousel-overlay">
+                    <div class="hero-content container">
+                        <h1 class="animate-up">QUERER ES <span class="text-dimogym">PODER</span></h1>
+                        <p>Transforma tu cuerpo y mente con el mejor equipamiento.</p>
+                        <button class="btn btn-primary btn-hero mt-4" data-bs-toggle="modal" data-bs-target="#modalMatricula">Empezar Ahora</button>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item" style="background-image: url('https://images.unsplash.com/photo-1571902943202-507ec2618e8f?q=80&w=1375&auto=format&fit=crop');">
+                <div class="carousel-overlay">
+                    <div class="hero-content container">
+                        <h1>ENTRENA SIN <span class="text-dimogym">LÍMITES</span></h1>
+                        <p>Abierto todos los días. Entrenadores expertos a tu disposición.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+    <!--SECTION -->
+    <section id="planes" class="section-landing container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold fs-1 font-monospace">NUESTROS PLANES</h2>
+            <p class="text-muted">Elige el plan que se adapte a tus objetivos</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card card-plan h-100 p-4 text-center text-white">
+                    <h3 class="fw-bold">MENSUAL</h3>
+                    <div class="price-tag my-3">S/ 80</div>
+                    <ul class="list-unstyled text-start mx-auto mb-4" style="max-width: 200px;">
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-dimogym me-2"></i>Acceso ilimitado</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-dimogym me-2"></i>Máquinas libres</li>
+                        <li class="mb-2"><i class="bi bi-x-circle-fill text-muted me-2"></i>Sin congelamiento</li>
+                    </ul>
+                    <button class="btn btn-outline-warning w-100 rounded-pill">Seleccionar</button>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card card-plan h-100 p-4 text-center text-white border-dimogym" style="transform: scale(1.05);">
+                    <div class="badge bg-dimogym text-dark position-absolute top-0 start-50 translate-middle px-3 py-2">MÁS POPULAR</div>
+                    <h3 class="fw-bold mt-2">TRIMESTRAL</h3>
+                    <div class="price-tag my-3">S/ 210</div>
+                    <ul class="list-unstyled text-start mx-auto mb-4" style="max-width: 200px;">
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-dimogym me-2"></i>Acceso ilimitado</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-dimogym me-2"></i>Rutina personalizada</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-dimogym me-2"></i>15 días congelamiento</li>
+                    </ul>
+                    <button class="btn btn-primary w-100 rounded-pill fw-bold">Seleccionar</button>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card card-plan h-100 p-4 text-center text-white">
+                    <h3 class="fw-bold">ANUAL</h3>
+                    <div class="price-tag my-3">S/ 700</div>
+                    <ul class="list-unstyled text-start mx-auto mb-4" style="max-width: 200px;">
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-dimogym me-2"></i>Todo incluido</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-dimogym me-2"></i>Nutricionista mensual</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-dimogym me-2"></i>60 días congelamiento</li>
+                    </ul>
+                    <button class="btn btn-outline-warning w-100 rounded-pill">Seleccionar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div style="display: flex; justify-content: space-between; align-items: center; width: 100%; font-weight: bold; ">
+            <span id="versionweb"></span>
+
+            <div style="flex: 1; text-align: center; margin-top:10px;">
+                © @DateTime.Now.Year DIMO GYM - Derechos Reservados
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

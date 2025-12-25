@@ -1,0 +1,57 @@
+﻿@{
+    Layout = "~/Views/Shared/_Layout_Inicio.cshtml";
+    ViewData["Title"] = "Socios";
+}
+
+<div class="container-fluid py-2 px-4" style="background-color: var(--sidebar-bg); border-bottom: 1px solid var(--border-color);">
+    <nav aria-label="breadcrumb" class="m-0">
+        <ol class="breadcrumb bg-transparent p-0 m-0">
+            <li class="breadcrumb-item fw-semibold" style="color: var(--color-text-muted);">
+                <i class="ri-home-4-fill me-1"></i> / Administración
+            </li>
+            <li class="breadcrumb-item active fw-bold text-dimogym" aria-current="page">Socios</li>
+        </ol>
+    </nav>
+</div>
+
+<div class="container-fluid mt-4 fade-in">
+    <div class="row g-3 align-items-end mb-4">
+        <div class="col-auto ms-auto">
+            <button class="btn btn-primary fw-semibold" id="btnIngresarSocio"
+                    data-bs-toggle="modal" data-bs-target="#modalSocio">
+                <i class="bi bi-person-plus-fill me-2"></i> Nuevo Socio
+            </button>
+        </div>
+    </div>
+
+    <div class="card shadow-sm border-0">
+        <div class="card-body">
+            <table id="tablaSocios" class="table table-hover w-100" style="width:100%">
+                <thead class="table-light">
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalSocio" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl">
+        <div class="modal-content border-0 shadow-lg">
+            <div class="modal-header">
+                <h5 class="modal-title fw-bold">Agregar nuevo Socio</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="contenidoModalSocio">
+                <partial name="~/Views/Socios/Modals/_AgregarSocio.cshtml" />
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/Socios/socios.js" asp-append-version="true"></script>
+    <script src="~/js/formulario/FormularioRegistroInterno.js" asp-append-version="true"></script>
+    <script src="~/js/Utils/Auxiliares.js"></script>
+
+}

@@ -1,0 +1,174 @@
+﻿:root {
+    /* ===== COLORES BASE DIMOGYM ===== */
+    --color-dimogym-0: #0A0A0A; /* Negro casi puro - Background principal */
+    --color-dimogym-1: #1A1A1A; /* Negro suave - Sidebar */
+    --color-dimogym-2: #2A2A2A; /* Gris oscuro - Elementos elevados */
+    --color-dimogym-3: #FFD000; /* Amarillo brand - Acentos */
+    --color-dimogym-4: #FFDB33; /* Amarillo hover */
+    --color-dimogym-5: #FCFDFF; /* Blanco suave - Contenido */
+    --color-dimogym-6: #E6BC00; /* Amarillo activo/pressed */
+    --color-dimogym-7: #F5F5F5; /* Gris muy claro - Content background */
+    /* Colores de texto */
+    --text-on-dark: #FFFFFF; /* Texto sobre fondos oscuros */
+    --text-on-light: #1A1A1A; /* Texto sobre fondos claros */
+    --text-on-yellow: #000000; /* Texto sobre amarillo */
+    --text-secondary: #B8B8B8; /* Texto secundario */
+    --text-muted: #808080; /* Texto atenuado */
+    /* Para modo oscuro (sidebar y elementos oscuros) */
+    --color-dimogym-dark-0: #0A0A0A;
+    --color-dimogym-dark-1: #1A1A1A;
+    --color-dimogym-dark-2: #2A2A2A;
+    --color-dimogym-dark-3: #FFD000;
+    --color-dimogym-dark-4: #FFDB33;
+    --color-dimogym-dark-5: #FCFDFF;
+    /* Para modo claro (contenido) */
+    --color-dimogym-light-0: #FFFFFF;
+    --color-dimogym-light-1: #F5F5F5;
+    --color-dimogym-light-2: #E5E5E5;
+    --color-dimogym-light-3: #FFD000;
+    --color-dimogym-light-4: #FFDB33;
+    --color-dimogym-light-5: #1A1A1A;
+
+    --color-dimogym-brand: var(--color-dimogym-3); /* Amarillo */
+    --color-dimogym-brand-hover: var(--color-dimogym-4); /* Amarillo claro */
+    --color-bg-dark-1: var(--color-dimogym-0); /* Fondo principal */
+    --color-bg-dark-2: var(--color-dimogym-1); /* Fondos secundarios/Cards */
+    --border-color: var(--color-dimogym-2);
+
+    --text-on-dark: #FFFFFF;
+    --text-muted: #808080;
+}
+
+/* ===== CLASES DE FONDO ===== */
+.bg-dimogym-0 {
+    background-color: var(--color-dimogym-0) !important;
+}
+
+.bg-dimogym-1 {
+    background-color: var(--color-dimogym-1) !important;
+}
+
+.bg-dimogym-2 {
+    background-color: var(--color-dimogym-2) !important;
+}
+
+.bg-dimogym-3 {
+    background-color: var(--color-dimogym-3) !important;
+}
+
+.bg-dimogym-4 {
+    background-color: var(--color-dimogym-4) !important;
+}
+
+.bg-dimogym-5 {
+    background-color: var(--color-dimogym-5) !important;
+}
+
+.bg-dimogym-7 {
+    background-color: var(--color-dimogym-7) !important;
+}
+
+/* ===== CLASES DE TEXTO ===== */
+.text-dimogym-0 {
+    color: var(--color-dimogym-0) !important;
+}
+
+.text-dimogym-1 {
+    color: var(--color-dimogym-1) !important;
+}
+
+.text-dimogym-3 {
+    color: var(--color-dimogym-3) !important;
+}
+
+.text-dimogym-yellow {
+    color: var(--color-dimogym-3) !important;
+}
+
+.text-on-dark {
+    color: var(--text-on-dark) !important;
+}
+
+.text-on-light {
+    color: var(--text-on-light) !important;
+}
+
+.text-secondary-dimogym {
+    color: var(--text-secondary) !important;
+}
+
+/* ===== CLASES DE BORDE ===== */
+.border-dimogym-1 {
+    border-color: var(--color-dimogym-1) !important;
+}
+
+.border-dimogym-3 {
+    border-color: var(--color-dimogym-3) !important;
+}
+
+.border-dark-subtle {
+    border-color: #333333 !important;
+}
+
+/* ===== HOVER EFFECTS ===== */
+.bg-dimogym-hover:hover {
+    background-color: var(--color-dimogym-2) !important;
+    transition: background-color 0.2s ease;
+}
+
+.bg-dimogym-yellow-hover:hover {
+    background-color: var(--color-dimogym-4) !important;
+    color: var(--text-on-yellow) !important;
+    transition: all 0.2s ease;
+}
+
+/* ===== ACTIVE STATES ===== */
+.bg-dimogym-active:active {
+    background-color: var(--color-dimogym-6) !important;
+}
+
+/* ===== GLOW EFFECT (para elementos importantes) ===== */
+.glow-yellow {
+    box-shadow: 0 0 20px rgba(255, 208, 0, 0.3);
+}
+
+.glow-yellow-strong {
+    box-shadow: 0 0 30px rgba(255, 208, 0, 0.5);
+}
+
+
+
+body {
+    background-color: var(--color-dimogym-0);
+    color: var(--text-on-dark);
+}
+
+/* Esta clase faltaba y es la que usa el título "QUERER ES PODER" */
+.text-dimogym {
+    color: var(--color-dimogym-brand) !important;
+}
+
+.bg-dimogym {
+    background-color: var(--color-dimogym-brand) !important;
+    color: #000 !important;
+}
+
+/* ===== SOBRESCRIBIR BOOTSTRAP (Para que los botones sean amarillos) ===== */
+.btn-primary {
+    background-color: var(--color-dimogym-brand);
+    border-color: var(--color-dimogym-brand);
+    color: #000; /* Texto negro para contraste en amarillo */
+    font-weight: 600;
+}
+
+    .btn-primary:hover {
+        background-color: var(--color-dimogym-brand-hover);
+        border-color: var(--color-dimogym-brand-hover);
+        color: #000;
+    }
+
+.btn-outline-light:hover {
+    background-color: var(--color-dimogym-brand);
+    border-color: var(--color-dimogym-brand);
+    color: #000;
+}

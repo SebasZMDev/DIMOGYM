@@ -1,0 +1,167 @@
+﻿body.landing-page {
+    background-color: var(--color-bg-dark-1);
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+.navbar-landing {
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 15px 0;
+    transition: all 0.3s ease;
+}
+
+.navbar-brand img {
+    height: 50px;
+}
+
+.nav-link {
+    color: #e0e0e0 !important;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    margin-left: 15px;
+    transition: color 0.3s;
+}
+
+    .nav-link:hover {
+        color: var(--color-dimogym-brand) !important;
+    }
+
+/* CARRUSEL */
+.hero-carousel {
+    height: 100vh;
+    position: relative;
+}
+
+.carousel-item {
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+}
+
+.carousel-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.8));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    line-height: 1;
+    margin-bottom: 20px;
+    text-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+    color: #ccc;
+    margin-bottom: 30px;
+}
+
+.btn-hero {
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 50px;
+}
+
+.section-landing {
+    padding: 80px 0;
+    border-bottom: 1px solid #222;
+}
+
+.card-plan {
+    background: var(--color-bg-dark-2);
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+    .card-plan:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 10px 30px rgba(255, 208, 0, 0.2);
+        border-color: var(--color-dimogym-brand);
+    }
+
+.price-tag {
+    font-family: 'Oswald', sans-serif;
+    font-size: 3rem;
+    color: var(--color-dimogym-brand);
+}
+
+/* =================== MÓVIL =================== */
+@media (max-width: 991px) {
+    /* Menú colapsado centrado */
+    .navbar-collapse {
+        background-color: #0A0A0A;
+        padding: 20px;
+        border-radius: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        margin-top: 10px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+
+    /* Centrar todo el contenido del menú */
+    .navbar-nav {
+        align-items: center !important;
+        text-align: center !important;
+    }
+
+    /* Links centrados con más espacio */
+    .nav-link {
+        margin: 0px 0 !important;
+        padding: 1px 0 !important;
+        display: block;
+        width: 100%;
+    }
+
+    /* Botones a ancho completo y centrados */
+    .navbar-nav .btn {
+        width: 100% !important;
+        max-width: 250px;
+        margin: 4px auto !important;
+        display: block;
+    }
+
+    /* Items del nav con margen para separación */
+    .navbar-nav .nav-item {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    /* Hero text más pequeño en móvil */
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    .btn-hero {
+        padding: 12px 30px;
+        font-size: 1rem;
+    }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+}

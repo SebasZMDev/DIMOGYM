@@ -1,0 +1,131 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = GymFitManager.PL.WEB
+build_property.RootNamespace = GymFitManager.PL.WEB
+build_property.ProjectDir = C:\Users\SebasZM\Downloads\GymFitManager\GymFitManager\GymFitManager\GymFitManagerWEB\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\SebasZM\Downloads\GymFitManager\GymFitManager\GymFitManager\GymFitManagerWEB
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Acceso/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjZXNvXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Clases/Calendario.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xhc2VzXENhbGVuZGFyaW8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Clases/EntrenadorClases.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xhc2VzXEVudHJlbmFkb3JDbGFzZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Clases/Gestion.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xhc2VzXEdlc3Rpb24uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Entrenador/Entrenadores.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW50cmVuYWRvclxFbnRyZW5hZG9yZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Entrenador/Modals/_AgregarEntrenador.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW50cmVuYWRvclxNb2RhbHNcX0FncmVnYXJFbnRyZW5hZG9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Entrenador/Modals/_EditarEntrenador.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW50cmVuYWRvclxNb2RhbHNcX0VkaXRhckVudHJlbmFkb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Entrenador/Modals/_VerEntrenador.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW50cmVuYWRvclxNb2RhbHNcX1ZlckVudHJlbmFkb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Formulario/FormularioRegistro.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRm9ybXVsYXJpb1xGb3JtdWxhcmlvUmVnaXN0cm8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Formulario/MensajeExito.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRm9ybXVsYXJpb1xNZW5zYWplRXhpdG8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Inicio/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW5pY2lvXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Landing/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFuZGluZ1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Rutinas/MisRutinas.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUnV0aW5hc1xNaXNSdXRpbmFzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Shared/Components/_Footer.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXENvbXBvbmVudHNcX0Zvb3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Shared/Components/_Header.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXENvbXBvbmVudHNcX0hlYWRlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Shared/Components/_SideBar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXENvbXBvbmVudHNcX1NpZGVCYXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Shared/_Layout_Inicio.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXRfSW5pY2lvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Socios/Modals/_AgregarSocio.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU29jaW9zXE1vZGFsc1xfQWdyZWdhclNvY2lvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Socios/Modals/_EditarSocio.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU29jaW9zXE1vZGFsc1xfRWRpdGFyU29jaW8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Socios/Modals/_VerSocio.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU29jaW9zXE1vZGFsc1xfVmVyU29jaW8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Socios/Socios.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU29jaW9zXFNvY2lvcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Usuarios/Usuario.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb3NcVXN1YXJpby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SebasZM/Downloads/GymFitManager/GymFitManager/GymFitManager/GymFitManagerWEB/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-77slo090s8

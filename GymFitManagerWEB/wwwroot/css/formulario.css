@@ -1,0 +1,462 @@
+﻿/* ===== VARIABLES DIMOGYM ===== */
+:root {
+    --dimogym-yellow: #FFD000;
+    --dimogym-yellow-hover: #FFDB33;
+    --dimogym-yellow-active: #E6BC00;
+    --dimogym-dark: #1A1A1A;
+    --dimogym-gray: #2A2A2A;
+    --text-dark: #1A1A1A;
+    --text-muted: #808080;
+}
+
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    padding: 20px 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.registration-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* ===== HEADER ===== */
+.header-section {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+    .header-section h2 {
+        color: var(--dimogym-dark);
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+        font-size: 2rem;
+    }
+
+    .header-section p {
+        color: var(--text-muted);
+        font-size: 1.05rem;
+    }
+
+/* ===== STEPPER HORIZONTAL ===== */
+.stepper-container {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    margin-bottom: 2rem;
+}
+
+.stepper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    margin-bottom: 0;
+}
+
+    .stepper::before {
+        content: '';
+        position: absolute;
+        top: 30px;
+        left: 20%;
+        right: 20%;
+        height: 3px;
+        background: #e0e0e0;
+        z-index: 0;
+    }
+
+.stepper-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+    flex: 1;
+}
+
+.stepper-circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: white;
+    border: 3px solid #e0e0e0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    transition: all 0.3s ease;
+    margin-bottom: 0.75rem;
+}
+
+.stepper-item.active .stepper-circle {
+    background: var(--dimogym-yellow);
+    border-color: var(--dimogym-yellow);
+    color: var(--dimogym-dark);
+    transform: scale(1.1);
+    box-shadow: 0 4px 15px rgba(255, 208, 0, 0.4);
+}
+
+.stepper-item.completed .stepper-circle {
+    background: var(--dimogym-dark);
+    border-color: var(--dimogym-dark);
+    color: white;
+}
+
+.stepper-label {
+    font-weight: 600;
+    color: var(--text-muted);
+    text-align: center;
+    font-size: 0.95rem;
+    max-width: 120px;
+}
+
+.stepper-item.active .stepper-label {
+    color: var(--dimogym-dark);
+    font-weight: 700;
+}
+
+/* ===== TARJETA FORMULARIO ===== */
+.form-card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    margin-bottom: 2rem;
+}
+
+.form-section-title {
+    color: var(--dimogym-dark);
+    font-weight: 700;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+    .form-section-title i {
+        color: var(--dimogym-yellow);
+    }
+
+.info-alert {
+    background: #fff9e6;
+    border-left: 4px solid var(--dimogym-yellow);
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    color: var(--text-dark);
+}
+
+/* ===== CAMPOS DE FORMULARIO ===== */
+.form-label {
+    font-weight: 600;
+    color: var(--dimogym-dark);
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.form-control, .form-select {
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 0.65rem 1rem;
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+}
+
+    .form-control:focus, .form-select:focus {
+        border-color: var(--dimogym-yellow);
+        box-shadow: 0 0 0 0.25rem rgba(255, 208, 0, 0.15);
+        outline: none;
+    }
+
+    .form-control:hover, .form-select:hover {
+        border-color: var(--dimogym-yellow-hover);
+    }
+
+    .form-control.is-invalid, .form-select.is-invalid {
+        border-color: #dc3545;
+    }
+
+.invalid-feedback {
+    display: block;
+    color: #dc3545;
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+}
+
+/* ===== BOTONES DE NAVEGACIÓN ===== */
+.navigation-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.btn-nav {
+    padding: 0.75rem 2rem;
+    font-weight: 600;
+    border-radius: 10px;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.btn-prev {
+    background: white;
+    color: var(--dimogym-dark);
+    border: 2px solid #e0e0e0;
+}
+
+    .btn-prev:hover:not(:disabled) {
+        background: #f8f9fa;
+        border-color: var(--dimogym-dark);
+        transform: translateX(-5px);
+    }
+
+    .btn-prev:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+
+.btn-next, .btn-finish {
+    background: var(--dimogym-yellow);
+    color: var(--dimogym-dark);
+}
+
+    .btn-next:hover, .btn-finish:hover {
+        background: var(--dimogym-yellow-hover);
+        transform: translateX(5px);
+        box-shadow: 0 4px 15px rgba(255, 208, 0, 0.3);
+    }
+
+.btn-finish {
+    background: #28a745;
+    color: white;
+}
+
+    .btn-finish:hover {
+        background: #218838;
+        transform: scale(1.05);
+    }
+
+/* ===== CONTENIDO DE PASOS ===== */
+.step-content {
+    display: none;
+}
+
+    .step-content.active {
+        display: block;
+        animation: fadeIn 0.4s ease;
+    }
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== MÉTODOS DE PAGO ===== */
+.payment-methods {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.payment-method {
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 1.5rem 1rem;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+    .payment-method:hover {
+        border-color: var(--dimogym-yellow);
+        background: #fff9e6;
+    }
+
+    .payment-method.selected {
+        border-color: var(--dimogym-yellow);
+        background: var(--dimogym-yellow);
+        color: var(--dimogym-dark);
+    }
+
+    .payment-method i {
+        font-size: 2rem;
+        margin-bottom: 0.5rem;
+    }
+
+/* ===== LOADING SPINNER ===== */
+.btn-nav:disabled {
+    pointer-events: none;
+}
+
+.spinner-border-sm {
+    width: 1rem;
+    height: 1rem;
+    border-width: 0.15em;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .stepper {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+        .stepper::before {
+            display: none;
+        }
+
+    .form-card {
+        padding: 1.5rem;
+    }
+
+    .btn-nav {
+        padding: 0.65rem 1.5rem;
+        font-size: 0.9rem;
+    }
+
+    .navigation-buttons {
+        flex-direction: column;
+    }
+
+    .header-section h2 {
+        font-size: 1.5rem;
+    }
+
+    .stepper-circle {
+        width: 50px;
+        height: 50px;
+        font-size: 1.25rem;
+    }
+}
+
+.pago-box {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.card-simulada {
+    width: 320px;
+    height: 190px;
+    background: linear-gradient(135deg, #1a1f71, #0d47a1);
+    color: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    font-family: monospace;
+    position: relative;
+}
+
+    .card-simulada .chip {
+        width: 50px;
+        height: 40px;
+        background: gold;
+        border-radius: 6px;
+        margin-bottom: 20px;
+    }
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+
+
+/* Contenido dinámico de métodos de pago */
+#contenido-metodo-pago {
+    min-height: 100px;
+}
+
+/* Simulador de Tarjeta */
+.card-simulator {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    min-height: 220px;
+    border-radius: 16px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+    .card-simulator::before {
+        content: '';
+        position: absolute;
+        top: -50%;
+        right: -50%;
+        width: 200%;
+        height: 200%;
+        background: radial-gradient(circle, rgba(255,255,255,0.15) 0%, transparent 70%);
+        animation: shine 10s infinite linear;
+    }
+
+@keyframes shine {
+    0% {
+        transform: translateX(-100%) translateY(-100%) rotate(30deg);
+    }
+
+    100% {
+        transform: translateX(100%) translateY(100%) rotate(30deg);
+    }
+}
+
+.card-chip img {
+    height: 45px;
+}
+
+.card-brand img {
+    height: 50px;
+}
+
+
+/* Alerta Efectivo */
+.alert-efectivo {
+    background: rgba(255, 208, 0, 0.15);
+    border: 2px solid var(--color-dimogym-brand);
+    border-radius: 16px;
+    padding: 30px;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* QR Yape - Optimizado para móvil */
+.qr-yape-container {
+    max-width: 340px;
+    margin: 0 auto;
+    border: 8px solid #f8f9fa;
+}
+
+@media (max-width: 576px) {
+    .qr-yape-container {
+        padding: 15px !important;
+        border-width: 6px !important;
+    }
+
+        .qr-yape-container img {
+            max-width: 260px !important;
+        }
+
+    #monto-yape {
+        font-size: 1.4rem !important;
+    }
+}

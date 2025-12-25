@@ -1,0 +1,306 @@
+﻿.grid-container {
+    display: grid;
+    grid-template-columns: 230px 1fr;
+    grid-template-rows: 50px 1fr auto;
+    grid-template-areas:
+        "sidebar header"
+        "sidebar content"
+        "sidebar footer";
+    min-height: 100dvh;
+    background-color: var(--color-dimogym-0);
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+    .grid-container.sidebar-collapsed {
+        grid-template-columns: 0 1fr;
+    }
+
+.sidebar {
+    background-color: var(--color-dimogym-1);
+    color: var(--text-on-dark);
+    grid-area: sidebar;
+    width: 230px;
+    transform: translateX(0);
+    opacity: 1;
+    transition: width 0.4s cubic-bezier(0.25, 0.8, 0.25, 1), transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1), opacity 0.3s ease;
+    overflow: hidden;
+    z-index: 10;
+    position: sticky;
+    top: 0;
+    height: 100dvh;
+    overflow-y: auto;
+}
+
+    .sidebar.sidebar-collapsed {
+        width: 0;
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+
+.header {
+    background-color: var(--color-dimogym-5);
+    color: var(--text-on-light);
+    grid-area: header;
+}
+
+.content-wrapper {
+    grid-area: content;
+    overflow: auto;
+    background-color: var(--color-dimogym-7);
+    color: var(--text-on-light);
+    min-height: 0;
+}
+
+.footer {
+    background-color: var(--color-dimogym-5);
+    color: var(--text-on-light);
+}
+
+.menu-boton {
+    width: 100%;
+    background-color: var(--color-dimogym-1);
+    color: #fff;
+    font-weight: 400;
+    border: 1px solid var(--color-dimogym-1);
+    border-radius: 8px;
+    padding: 10px 14px;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+    .menu-boton:hover {
+        background-color: var(--color-dimogym-2);
+        cursor: pointer;
+    }
+
+    .menu-boton .flecha {
+        transition: transform 0.3s ease;
+    }
+
+.submenu {
+    background-color: var(--color-dimogym-0);
+    border-left: 2px solid var(--color-dimogym-3);
+    margin-left: 15px;
+    padding: 6px 0;
+}
+
+.submenu-item {
+    display: block;
+    padding: 6px 15px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: background-color 0.2s ease;
+    position: relative;
+    margin: 0 5px;
+    border-radius: 6px;
+}
+
+    .submenu-item:hover,
+    .submenu-item.active {
+        background-color: var(--color-dimogym-3) !important;
+        color: var(--text-on-yellow) !important;
+        font-weight: 600;
+    }
+
+        .submenu-item.active:hover {
+            background-color: var(--color-dimogym-4) !important;
+        }
+
+.collapse.show {
+    border-left: 2px solid var(--color-dimogym-3);
+}
+
+/* =================== TOOLTIP CUSTOMIZADO =================== */
+.custom-tooltip-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+    .custom-tooltip-wrapper .custom-tooltip-text {
+        visibility: hidden;
+        background-color: #ffffff;
+        color: #002060;
+        text-align: center;
+        border-radius: 8px;
+        padding: 8px 12px;
+        position: absolute;
+        z-index: 1000;
+        bottom: 140%;
+        left: 50%;
+        transform: translateX(-50%);
+        opacity: 0;
+        white-space: nowrap;
+        font-size: 14px;
+        font-weight: bold;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        transition: opacity 0.3s ease, visibility 0.3s ease;
+        pointer-events: none;
+    }
+
+    .custom-tooltip-wrapper:hover .custom-tooltip-text {
+        visibility: visible;
+        opacity: 1;
+    }
+
+.custom-tooltip-text::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    margin-left: -8px;
+    border: 8px solid transparent;
+    border-top-color: #ffffff;
+}
+
+/* =================== BOTÓN LIMPIAR =================== */
+.btn-clean {
+    border: none !important;
+    box-shadow: none !important;
+    background-color: transparent !important;
+    padding: 8px 14px;
+    transition: all 0.2s ease;
+    outline: none !important;
+}
+
+    .btn-clean.btn-danger {
+        color: #dc3545;
+    }
+
+        .btn-clean.btn-danger:hover {
+            background-color: rgba(220, 53, 69, 0.12) !important;
+            color: #b02a37;
+            border-radius: 6px;
+        }
+
+        .btn-clean.btn-danger:focus,
+        .btn-clean.btn-danger:active,
+        .btn-clean.btn-danger:focus-visible {
+            background-color: rgba(220, 53, 69, 0.18) !important;
+            color: #b02a37 !important;
+            box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.25) !important;
+        }
+
+        .btn-clean.btn-danger:active {
+            transform: translateY(1px);
+        }
+
+.form-select option {
+    text-align: left !important;
+    padding-left: 12px !important;
+}
+
+.form-select {
+    text-align: left !important;
+}
+
+.select2-results__option {
+    text-align: left !important;
+}
+
+/* =================== OVERLAY MÓVIL =================== */
+.sidebar-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 1025;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+    .sidebar-overlay.show {
+        display: block;
+        opacity: 1;
+    }
+
+/* =================== RESPONSIVE MÓVIL =================== */
+@media (max-width: 991.98px) {
+    .grid-container {
+        grid-template-columns: 0 1fr;
+    }
+
+    .sidebar {
+        position: fixed; 
+        left: 0;
+        top: 0;
+        width: 230px;
+        height: 100vh;
+        transform: translateX(-100%);
+        z-index: 1030; 
+        box-shadow: 2px 0 10px rgba(0, 0, 0, 0.3);
+    }
+
+        .sidebar.show {
+            transform: translateX(0);
+        }
+
+    .btn-menu-mobile {
+        display: block !important;
+    }
+}
+
+/* =================== HEADER, CONTENT, FOOTER =================== */
+.header {
+    grid-area: header;
+    background-color: var(--color-dimogym-5);
+    color: var(--text-on-light);
+    z-index: 1020;
+    position: sticky;
+    top: 0;
+}
+
+.footer {
+    grid-area: footer;
+    background-color: var(--color-dimogym-5);
+    color: var(--text-on-light);
+}
+
+.btn-menu-mobile {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: var(--text-on-light);
+}
+
+/* ---- Estilos generales para TODAS las tablas ---- */
+table {
+    border-radius: 6px !important;
+    overflow: hidden;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.12), 4px 0px 8px rgba(0,0,0,0.10);
+}
+
+    table thead th {
+        border-right: 1px solid #dee2e6 !important;
+        border-bottom: 2px solid #dee2e6 !important;
+    }
+
+    table tbody td {
+        border: none !important;
+    }
+
+    table.dataTable.no-footer {
+        border-bottom: none !important;
+    }
+
+.table.table-striped > tbody > tr:nth-of-type(odd) {
+    --bs-table-accent-bg: #F8FEFF !important;
+    background-color: #F8FEFF !important;
+}
+
+.table td,
+.table th {
+    border-color: #EAEAEA !important;
+}
+
+.table.table-hover tbody tr:hover {
+    --bs-table-bg: #FFF9E6 !important;
+    background-color: #FFF9E6 !important;
+}

@@ -1,0 +1,113 @@
+﻿@using System.Security.Claims
+<style>
+    .small-text {
+        font-size: 0.75rem;
+    }
+
+    .logout-hover:hover {
+        background-color: #f8f9fa !important;
+        color: #dc3545 !important;
+    }
+
+        .logout-hover:hover i {
+            color: #dc3545 !important;
+        }
+</style>
+
+<div class="d-flex justify-content-between align-items-center h-100 px-3">
+    <!-- Botón hamburguesa (el que tú quieres usar) -->
+    <div class="d-flex align-items-center">
+        <i class="ri-menu-2-line fs-4 text-muted" id="hamburger-menu" style="cursor: pointer;"></i>
+    </div>
+
+    <!-- Usuario -->
+    <div class="dropdown d-flex align-items-center">
+        <i class="bi bi-person-circle fs-3 me-2 text-muted"></i>
+        <a class="dropdown-toggle text-dark text-decoration-none"
+           href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <span id="nombre-usuario-header">@User.Identity.Name</span>
+        </a>
+        <ul class="dropdown-menu dropdown-menu-end">
+            <li>
+                <div class="dropdown-item-text text-center">
+                    <div><b id="nombre-usuario">@User.Identity.Name</b></div>
+                    <div class="small-text text-muted">
+                        <span id="rol-usuario">@(User.FindFirst(ClaimTypes.Role)?.Value ?? "Usuario")</span>
+                    </div>
+                </div>
+            </li>
+            <li><hr class="dropdown-divider"></li>
+            <li>
+                <form asp-controller="Acceso" asp-action="Logout" method="post">
+                    <button type="submit" class="dropdown-item logout-hover d-flex align-items-center text-danger border-0 bg-transparent w-100">
+                        <i class="bi bi-box-arrow-left me-2"></i> Cerrar sesión
+                    </button>
+                </form>
+            </li>
+        </ul>
+    </div>
+</div>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const menuIcon = document.getElementById("hamburger-menu");
+        const sidebar = document.querySelector(".sidebar");
+        const overlay = document.getElementById("sidebarOverlay");
+        const body = document.body;
+
+        // Función para abrir/cerrar en móvil
+        function toggleMobileMenu() {
+            sidebar.classList.toggle("show");
+            overlay.classList.toggle("show");
+            if (sidebar.classList.contains("show")) {
+                body.style.overflow = "hidden";
+            } else {
+                body.style.overflow = "";
+            }
+        }
+
+
+        menuIcon.addEventListener("click", function () {
+            if (window.innerWidth <= 991.98) {
+                toggleMobileMenu();
+            } else {
+                sidebar.classList.toggle("sidebar-collapsed");
+                document.querySelector(".grid-container").classList.toggle("sidebar-collapsed");
+                menuIcon.classList.toggle("ri-menu-2-line");
+                menuIcon.classList.toggle("ri-menu-3-line");
+            }
+        });
+
+        overlay?.addEventListener("click", function () {
+            if (window.innerWidth <= 991.98) {
+                sidebar.classList.remove("show");
+                overlay.classList.remove("show");
+                body.style.overflow = "";
+            }
+        });
+
+        document.addEventListener("keydown", function (e) {
+            if (e.key === "Escape" && sidebar.classList.contains("show")) {
+                sidebar.classList.remove("show");
+                overlay.classList.remove("show");
+                body.style.overflow = "";
+            }
+        });
+
+        window.addEventListener("resize", function () {
+            if (window.innerWidth > 991.98) {
+                // Al pasar a escritorio: quitar clases móviles
+                sidebar.classList.remove("show");
+                overlay?.classList.remove("show");
+                body.style.overflow = "";
+            }
+        });
+
+        const nombreHeader = document.getElementById("nombre-usuario-header");
+        const nombreDropdown = document.getElementById("nombre-usuario");
+        const rolBadge = document.getElementById("rol-usuario");
+        if (nombreHeader) nombreHeader.textContent = "@User.Identity.Name";
+        if (nombreDropdown) nombreDropdown.textContent = "@User.Identity.Name";
+        if (rolBadge) rolBadge.textContent = "@(User.FindFirst(ClaimTypes.Role)?.Value ?? "Usuario")";
+    });
+</script>

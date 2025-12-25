@@ -1,0 +1,349 @@
+﻿
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+
+.main-content {
+    min-height: 100vh;
+    padding: 40px 20px;
+    position: relative;
+}
+
+.login-wrapper {
+    min-height: calc(100vh - 140px);
+    align-items: center;
+}
+
+
+.card-login__image {
+    padding: 60px;
+    position: relative;
+}
+
+#logo-dimo {
+    max-width: 100%;
+    height: auto;
+    filter: drop-shadow(0 20px 40px rgba(255, 208, 0, 0.3));
+    animation: logoFloat 4s ease-in-out infinite;
+}
+
+@keyframes logoFloat {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+
+.right-card {
+    background-color: var(--color-dimogym-1);
+    border: 2px solid var(--color-dimogym-2);
+    border-radius: 20px;
+    padding: 50px 40px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    position: relative;
+    overflow: hidden;
+}
+
+    .right-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 2px;
+        background: linear-gradient(90deg, transparent, var(--color-dimogym-3), transparent);
+        animation: borderSlide 3s ease-in-out infinite;
+    }
+
+@keyframes borderSlide {
+    0% {
+        left: -100%;
+    }
+
+    50% {
+        left: 100%;
+    }
+
+    100% {
+        left: 100%;
+    }
+}
+
+.right-card h2 {
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+}
+
+
+.form-control {
+    background-color: var(--color-dimogym-2);
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 14px 20px;
+    color: var(--text-on-dark);
+    font-size: 15px;
+    transition: all 0.3s ease;
+    margin-bottom: 20px;
+}
+
+    .form-control::placeholder {
+        color: var(--text-muted);
+        opacity: 0.8;
+    }
+
+    .form-control:focus {
+        background-color: var(--color-dimogym-2);
+        border-color: var(--color-dimogym-3);
+        box-shadow: 0 0 0 3px rgba(255, 208, 0, 0.15);
+        outline: none;
+        color: var(--text-on-dark);
+    }
+
+    .form-control:-webkit-autofill,
+    .form-control:-webkit-autofill:hover,
+    .form-control:-webkit-autofill:focus {
+        -webkit-text-fill-color: var(--text-on-dark);
+        -webkit-box-shadow: 0 0 0 1000px var(--color-dimogym-2) inset;
+        transition: background-color 5000s ease-in-out 0s;
+        border-color: var(--color-dimogym-3);
+    }
+
+.btn-primary {
+    width: 100%;
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    border-radius: 12px;
+    border: none;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+    .btn-primary::before {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 0;
+        height: 0;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.2);
+        transform: translate(-50%, -50%);
+        transition: width 0.6s, height 0.6s;
+    }
+
+    .btn-primary:hover::before {
+        width: 300px;
+        height: 300px;
+    }
+
+    .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 30px rgba(255, 208, 0, 0.4);
+    }
+
+    .btn-primary:active {
+        transform: translateY(0);
+    }
+
+.alert-danger {
+    background-color: rgba(220, 53, 69, 0.1);
+    border: 1px solid rgba(220, 53, 69, 0.3);
+    border-radius: 12px;
+    color: #ff6b6b;
+    padding: 12px 18px;
+    margin-top: 20px;
+    font-size: 14px;
+    animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 13px;
+    background: linear-gradient(to top, var(--color-dimogym-0) 0%, transparent 100%);
+    z-index: 10;
+}
+
+@media (max-width: 991px) {
+    .main-content {
+        padding: 30px 20px;
+    }
+
+    .login-wrapper {
+        min-height: auto;
+    }
+
+    .right-card {
+        padding: 40px 35px;
+        margin-top: 0;
+    }
+
+        .right-card h2 {
+            font-size: 24px;
+            margin-bottom: 35px;
+        }
+
+    footer {
+        position: relative;
+        margin-top: 40px;
+    }
+}
+
+
+@media (max-width: 576px) {
+    .main-content {
+        padding: 20px 15px;
+    }
+    .card-login__image {
+        padding: 20px !important; 
+        text-align: center;
+    }
+
+    #logo-dimo {
+        max-width: 180px; 
+        margin-bottom: 10px;
+    }
+    .right-card {
+        padding: 35px 25px;
+        border-radius: 16px;
+    }
+
+        .right-card h2 {
+            font-size: 22px;
+            margin-bottom: 30px;
+            letter-spacing: 1.5px;
+        }
+
+    .form-control {
+        padding: 12px 16px;
+        font-size: 14px;
+        margin-bottom: 16px;
+        border-radius: 10px;
+    }
+
+    .btn-primary {
+        padding: 12px 24px;
+        font-size: 15px;
+        border-radius: 10px;
+        letter-spacing: 1px;
+    }
+
+    .alert-danger {
+        font-size: 13px;
+        padding: 10px 14px;
+    }
+
+    footer {
+        font-size: 12px;
+        padding: 15px;
+        margin-top: 30px;
+    }
+}
+
+
+@media (max-width: 375px) {
+    .right-card {
+        padding: 30px 20px;
+    }
+
+        .right-card h2 {
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+    .form-control {
+        padding: 10px 14px;
+        font-size: 13px;
+    }
+
+    .btn-primary {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+}
+
+
+@media (max-height: 600px) and (orientation: landscape) {
+    .main-content {
+        padding: 20px;
+    }
+
+    .right-card {
+        padding: 25px 30px;
+    }
+
+        .right-card h2 {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+    .form-control {
+        padding: 10px 16px;
+        margin-bottom: 12px;
+    }
+
+    .btn-primary {
+        padding: 10px 24px;
+    }
+
+    footer {
+        position: relative;
+        margin-top: 20px;
+        padding: 10px;
+    }
+}
+
+
+.form-control:focus-visible,
+.btn-primary:focus-visible {
+    outline: 2px solid var(--color-dimogym-3);
+    outline-offset: 2px;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}

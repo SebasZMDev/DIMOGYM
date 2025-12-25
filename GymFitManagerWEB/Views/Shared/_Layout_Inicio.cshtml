@@ -1,0 +1,139 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - DYMO GYM</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.7/css/dataTables.bootstrap5.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet">
+    <link href="~/css/dimogym-colors.css" rel="stylesheet" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/sidebar.css" asp-append-version="true" />
+    <link rel="stylesheet" href="https://cdn.datatables.net/responsive/2.5.0/css/responsive.bootstrap5.min.css">
+    @await RenderSectionAsync("HeadStyles", required: false)
+</head>
+<style>
+    /* Solo móvil: sidebar deslizante */
+    @@media (max-width: 991.98px) {
+        .grid-container
+
+    {
+        grid-template-columns: 0fr 1fr !important;
+    }
+
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 230px;
+        height: 100dvh;
+        z-index: 1040;
+        transform: translateX(-100%);
+        transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+        .sidebar.show {
+            transform: translateX(0);
+        }
+
+    }
+
+    /* Overlay móvil */
+    .sidebar-overlay {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.6);
+        z-index: 1030;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+        .sidebar-overlay.show {
+            display: block;
+            opacity: 1;
+        }
+</style>
+
+<body>
+
+    <div class="grid-container">
+        <aside class="sidebar" id="sidebar">
+            <partial name="Components/_Sidebar" />
+        </aside>
+
+        <header class="header border-bottom" id="header">
+
+            <partial name="Components/_Header" />
+        </header>
+
+        <main class="content-wrapper" id="content">
+            @RenderBody()
+        </main>
+
+        <footer class="footer border-top">
+            <partial name="Components/_Footer" />
+        </footer>
+    </div>
+    <!-- Overlay para móvil -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <!-- 1. jQuery (solo una vez) -->
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+
+    <!-- 2. Bootstrap (requiere jQuery) -->
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- 3. DataTables (requiere jQuery) -->
+    <script src="https://cdn.datatables.net/1.13.7/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.7/js/dataTables.bootstrap5.min.js"></script>
+
+    <!-- 4. Moment.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.4/moment.min.js"></script>
+
+    <!-- 5. SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.min.js"></script>
+    <!-- 6. Tus scripts personalizados (al final, para que jQuery ya exista) -->
+   <script src="~/js/sidebar/sidebar.js" asp-append-version="true"></script>
+
+    <script src="https://cdn.datatables.net/responsive/2.5.0/js/dataTables.responsive.min.js"></script>
+    <script src="https://cdn.datatables.net/responsive/2.5.0/js/responsive.bootstrap5.min.js"></script>
+
+    <script>
+        $(document).ready(function () {
+            const $sidebar = $('#sidebar');
+            const $overlay = $('#sidebarOverlay');
+            const $btnMenu = $('#btnMenuMobile');
+            const $body = $('body');
+
+            // Abrir sidebar en móvil
+            $btnMenu.on('click', function () {
+                $sidebar.addClass('show');
+                $overlay.addClass('show');
+                $body.css('overflow', 'hidden'); // evita scroll del fondo
+            });
+
+            // Cerrar al hacer clic en overlay
+            $overlay.on('click', function () {
+                $sidebar.removeClass('show');
+                $overlay.removeClass('show');
+                $body.css('overflow', '');
+            });
+
+            // Cerrar con tecla ESC
+            $(document).on('keydown', function (e) {
+                if (e.key === "Escape" && $sidebar.hasClass('show')) {
+                    $sidebar.removeClass('show');
+                    $overlay.removeClass('show');
+                    $body.css('overflow', '');
+                }
+            });
+        });
+    </script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

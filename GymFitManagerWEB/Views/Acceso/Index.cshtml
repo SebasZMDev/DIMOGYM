@@ -1,0 +1,98 @@
+﻿﻿@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login | DIMOGYM</title>
+    <!-- Bootstrap Icons + Remixicon -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css">
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+          integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="~/css/acceso.css" asp-append-version="true" />
+    <link href="~/css/dimogym-colors.css" rel="stylesheet" asp-append-version="true" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+
+</head>
+<body>
+
+    <div class="main-content d-flex align-items-center justify-content-center bg-dimogym-0">
+        <div class="container">
+            <div class="row justify-content-center login-wrapper">
+                <!-- LADO IZQUIERDO -->
+                <div class="col-lg-7 col-12 d-flex flex-column justify-content-center align-items-center align-items-lg-start card-login__image mb-4 mb-lg-0">
+                    <img id="logo-dimo" src="~/images/logo_dimo_gym.png" alt="Logo DIMOGYM" class="img-fluid" />
+                </div>
+                <!-- LADO DERECHO -->
+                <div class="col-lg-5 col-12">
+                    <div class="right-card">
+                        <h2 class="text-center mb-4 text-dimogym-yellow" style="font-weight: 800;">INICIAR SESIÓN</h2>
+                        <form asp-controller="Acceso" asp-action="Login" method="post">
+                            <div class="mb-4">
+                                <input type="email" name="correo" id="correo" class="form-control custom-input"
+                                       placeholder="Correo electrónico" required autocomplete="email" 
+                                       maxlength="30" />
+                            </div>
+                            <div class="mb-5">
+                                <div class="input-group">
+                                    <input type="password" name="clave" id="clave"
+                                           class="form-control custom-input"
+                                           placeholder="Contraseña"
+                                           required autocomplete="current-password"
+                                           style="margin-bottom: 0; border-right: none; border-top-right-radius: 0; border-bottom-right-radius: 0;"
+                                           maxlength="30" />
+
+                                    <button class="btn btn-outline-secondary" type="button" id="btnTogglePassword"
+                                            style="background-color: var(--color-dimogym-2); border: 2px solid transparent;">
+                                        <i class="bi bi-eye text-muted" id="iconEye"></i>
+                                    </button>                                   
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-glow w-100 mb-3">
+                                Iniciar Sesión
+                            </button>
+                            @if (ViewBag.Error != null)
+                            {
+                                <div class="alert alert-danger mt-3" role="alert">
+                                    @ViewBag.Error
+                                </div>
+                            }
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="text-center">
+        <div class="container">
+            © @DateTime.Now.Year BIASS - Todos los derechos reservados
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script>
+        const togglePasswordBtn = document.querySelector('#btnTogglePassword');
+        const passwordInput = document.querySelector('#clave');
+        const icon = document.querySelector('#iconEye');
+
+        togglePasswordBtn.addEventListener('click', function () {
+            const type = passwordInput.getAttribute('type') === 'password' ? 'text' : 'password';
+            passwordInput.setAttribute('type', type);
+
+            if (type === 'text') {
+                icon.classList.remove('bi-eye');
+                icon.classList.add('bi-eye-slash');
+            } else {
+                icon.classList.remove('bi-eye-slash');
+                icon.classList.add('bi-eye');
+            }
+        });
+    </script>
+</body>
+</html>
